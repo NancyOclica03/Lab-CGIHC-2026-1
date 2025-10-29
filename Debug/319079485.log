@@ -1,0 +1,24 @@
+﻿  fuentesDeLuz.cpp
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\fuentesDeLuz.cpp(189,24): warning C4244: 'inicializando': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\fuentesDeLuz.cpp(228,21): warning C4244: '=': conversión de 'double' a 'T'; posible pérdida de datos
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\fuentesDeLuz.cpp(228,21): warning C4244:         with
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\fuentesDeLuz.cpp(228,21): warning C4244:         [
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\fuentesDeLuz.cpp(228,21): warning C4244:             T=float
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\fuentesDeLuz.cpp(228,21): warning C4244:         ]
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\fuentesDeLuz.cpp(229,21): warning C4244: '=': conversión de 'double' a 'T'; posible pérdida de datos
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\fuentesDeLuz.cpp(229,21): warning C4244:         with
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\fuentesDeLuz.cpp(229,21): warning C4244:         [
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\fuentesDeLuz.cpp(229,21): warning C4244:             T=float
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\fuentesDeLuz.cpp(229,21): warning C4244:         ]
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\fuentesDeLuz.cpp(230,21): warning C4244: '=': conversión de 'double' a 'T'; posible pérdida de datos
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\fuentesDeLuz.cpp(230,21): warning C4244:         with
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\fuentesDeLuz.cpp(230,21): warning C4244:         [
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\fuentesDeLuz.cpp(230,21): warning C4244:             T=float
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\fuentesDeLuz.cpp(230,21): warning C4244:         ]
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\fuentesDeLuz.cpp(460,11): warning C4244: '=': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\fuentesDeLuz.cpp(461,11): warning C4244: '=': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\fuentesDeLuz.cpp(465,18): warning C4244: 'inicializando': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\fuentesDeLuz.cpp(466,18): warning C4244: 'inicializando': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\fuentesDeLuz.cpp(468,10): warning C4244: '=': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\fuentesDeLuz.cpp(469,10): warning C4244: '=': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+  319079485.vcxproj -> C:\Users\Nancy Oclica\Downloads\319079485\319079485\Debug\319079485.exe

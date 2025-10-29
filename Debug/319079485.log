@@ -1,0 +1,9 @@
+﻿  Iluminacion.cpp
+C:\Users\CGIH9\Desktop\319079485\319079485\Iluminacion.cpp(199,30): warning C4244: 'inicializando': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\CGIH9\Desktop\319079485\319079485\Iluminacion.cpp(359,17): warning C4244: '=': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\CGIH9\Desktop\319079485\319079485\Iluminacion.cpp(360,17): warning C4244: '=': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\CGIH9\Desktop\319079485\319079485\Iluminacion.cpp(364,21): warning C4244: 'inicializando': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\CGIH9\Desktop\319079485\319079485\Iluminacion.cpp(365,21): warning C4244: 'inicializando': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\CGIH9\Desktop\319079485\319079485\Iluminacion.cpp(367,13): warning C4244: '=': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\CGIH9\Desktop\319079485\319079485\Iluminacion.cpp(368,13): warning C4244: '=': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+  319079485.vcxproj -> C:\Users\CGIH9\Desktop\319079485\Debug\319079485.exe

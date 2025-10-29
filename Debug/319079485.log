@@ -1,0 +1,10 @@
+﻿  Texturizado.cpp
+C:\Users\CGIH9\Desktop\319079485\319079485\Texturizado.cpp(198,24): warning C4244: 'inicializando': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\CGIH9\Desktop\319079485\319079485\Texturizado.cpp(298,11): warning C4244: '=': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\CGIH9\Desktop\319079485\319079485\Texturizado.cpp(299,11): warning C4244: '=': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\CGIH9\Desktop\319079485\319079485\Texturizado.cpp(303,18): warning C4244: 'inicializando': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\CGIH9\Desktop\319079485\319079485\Texturizado.cpp(304,18): warning C4244: 'inicializando': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\CGIH9\Desktop\319079485\319079485\Texturizado.cpp(306,10): warning C4244: '=': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\CGIH9\Desktop\319079485\319079485\Texturizado.cpp(307,10): warning C4244: '=': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+soil2-debug.lib(image_DXT.obj) : warning LNK4099: no se encontró PDB '' con 'soil2-debug.lib(image_DXT.obj)' o en ''; se vinculará el objeto sin tener en cuenta información de depuración
+  319079485.vcxproj -> C:\Users\CGIH9\Desktop\319079485\Debug\319079485.exe

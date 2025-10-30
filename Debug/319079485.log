@@ -1,0 +1,29 @@
+﻿  Maquina de estados.cpp
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\Maquina de estados.cpp(211,24): warning C4244: 'inicializando': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\Maquina de estados.cpp(251,20): warning C4244: '=': conversión de 'double' a 'T'; posible pérdida de datos
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\Maquina de estados.cpp(251,20): warning C4244:         with
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\Maquina de estados.cpp(251,20): warning C4244:         [
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\Maquina de estados.cpp(251,20): warning C4244:             T=float
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\Maquina de estados.cpp(251,20): warning C4244:         ]
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\Maquina de estados.cpp(252,20): warning C4244: '=': conversión de 'double' a 'T'; posible pérdida de datos
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\Maquina de estados.cpp(252,20): warning C4244:         with
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\Maquina de estados.cpp(252,20): warning C4244:         [
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\Maquina de estados.cpp(252,20): warning C4244:             T=float
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\Maquina de estados.cpp(252,20): warning C4244:         ]
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\Maquina de estados.cpp(253,20): warning C4244: '=': conversión de 'double' a 'T'; posible pérdida de datos
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\Maquina de estados.cpp(253,20): warning C4244:         with
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\Maquina de estados.cpp(253,20): warning C4244:         [
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\Maquina de estados.cpp(253,20): warning C4244:             T=float
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\Maquina de estados.cpp(253,20): warning C4244:         ]
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\Maquina de estados.cpp(544,15): warning C4305: '+=': truncamiento de 'double' a 'T'
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\Maquina de estados.cpp(544,15): warning C4305:         with
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\Maquina de estados.cpp(544,15): warning C4305:         [
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\Maquina de estados.cpp(544,15): warning C4305:             T=float
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\Maquina de estados.cpp(544,15): warning C4305:         ]
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\Maquina de estados.cpp(554,11): warning C4244: '=': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\Maquina de estados.cpp(555,11): warning C4244: '=': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\Maquina de estados.cpp(559,18): warning C4244: 'inicializando': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\Maquina de estados.cpp(560,18): warning C4244: 'inicializando': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\Maquina de estados.cpp(562,10): warning C4244: '=': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\Nancy Oclica\Downloads\319079485\319079485\319079485\Maquina de estados.cpp(563,10): warning C4244: '=': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+  319079485.vcxproj -> C:\Users\Nancy Oclica\Downloads\319079485\319079485\Debug\319079485.exe

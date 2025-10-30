@@ -1,0 +1,29 @@
+﻿  KeyFrames.cpp
+C:\Users\Nancy Oclica\Downloads\319079485 - copia\319079485\319079485\KeyFrames.cpp(324,24): warning C4244: 'inicializando': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\Nancy Oclica\Downloads\319079485 - copia\319079485\319079485\KeyFrames.cpp(364,20): warning C4244: '=': conversión de 'double' a 'T'; posible pérdida de datos
+C:\Users\Nancy Oclica\Downloads\319079485 - copia\319079485\319079485\KeyFrames.cpp(364,20): warning C4244:         with
+C:\Users\Nancy Oclica\Downloads\319079485 - copia\319079485\319079485\KeyFrames.cpp(364,20): warning C4244:         [
+C:\Users\Nancy Oclica\Downloads\319079485 - copia\319079485\319079485\KeyFrames.cpp(364,20): warning C4244:             T=float
+C:\Users\Nancy Oclica\Downloads\319079485 - copia\319079485\319079485\KeyFrames.cpp(364,20): warning C4244:         ]
+C:\Users\Nancy Oclica\Downloads\319079485 - copia\319079485\319079485\KeyFrames.cpp(365,20): warning C4244: '=': conversión de 'double' a 'T'; posible pérdida de datos
+C:\Users\Nancy Oclica\Downloads\319079485 - copia\319079485\319079485\KeyFrames.cpp(365,20): warning C4244:         with
+C:\Users\Nancy Oclica\Downloads\319079485 - copia\319079485\319079485\KeyFrames.cpp(365,20): warning C4244:         [
+C:\Users\Nancy Oclica\Downloads\319079485 - copia\319079485\319079485\KeyFrames.cpp(365,20): warning C4244:             T=float
+C:\Users\Nancy Oclica\Downloads\319079485 - copia\319079485\319079485\KeyFrames.cpp(365,20): warning C4244:         ]
+C:\Users\Nancy Oclica\Downloads\319079485 - copia\319079485\319079485\KeyFrames.cpp(366,20): warning C4244: '=': conversión de 'double' a 'T'; posible pérdida de datos
+C:\Users\Nancy Oclica\Downloads\319079485 - copia\319079485\319079485\KeyFrames.cpp(366,20): warning C4244:         with
+C:\Users\Nancy Oclica\Downloads\319079485 - copia\319079485\319079485\KeyFrames.cpp(366,20): warning C4244:         [
+C:\Users\Nancy Oclica\Downloads\319079485 - copia\319079485\319079485\KeyFrames.cpp(366,20): warning C4244:             T=float
+C:\Users\Nancy Oclica\Downloads\319079485 - copia\319079485\319079485\KeyFrames.cpp(366,20): warning C4244:         ]
+C:\Users\Nancy Oclica\Downloads\319079485 - copia\319079485\319079485\KeyFrames.cpp(294,18): warning C4101: 'EBO': variable local sin referencia
+C:\Users\Nancy Oclica\Downloads\319079485 - copia\319079485\319079485\KeyFrames.cpp(595,14): warning C4305: '+=': truncamiento de 'double' a 'float'
+C:\Users\Nancy Oclica\Downloads\319079485 - copia\319079485\319079485\KeyFrames.cpp(600,14): warning C4305: '-=': truncamiento de 'double' a 'float'
+C:\Users\Nancy Oclica\Downloads\319079485 - copia\319079485\319079485\KeyFrames.cpp(605,14): warning C4305: '-=': truncamiento de 'double' a 'float'
+C:\Users\Nancy Oclica\Downloads\319079485 - copia\319079485\319079485\KeyFrames.cpp(610,14): warning C4305: '+=': truncamiento de 'double' a 'float'
+C:\Users\Nancy Oclica\Downloads\319079485 - copia\319079485\319079485\KeyFrames.cpp(784,11): warning C4244: '=': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\Nancy Oclica\Downloads\319079485 - copia\319079485\319079485\KeyFrames.cpp(785,11): warning C4244: '=': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\Nancy Oclica\Downloads\319079485 - copia\319079485\319079485\KeyFrames.cpp(789,18): warning C4244: 'inicializando': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\Nancy Oclica\Downloads\319079485 - copia\319079485\319079485\KeyFrames.cpp(790,18): warning C4244: 'inicializando': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\Nancy Oclica\Downloads\319079485 - copia\319079485\319079485\KeyFrames.cpp(792,10): warning C4244: '=': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+C:\Users\Nancy Oclica\Downloads\319079485 - copia\319079485\319079485\KeyFrames.cpp(793,10): warning C4244: '=': conversión de 'double' a 'GLfloat'; posible pérdida de datos
+  319079485.vcxproj -> C:\Users\Nancy Oclica\Downloads\319079485 - copia\319079485\Debug\319079485.exe
